@@ -1,3 +1,9 @@
+---
+name: real-photo-promo-video
+description: Make a school or organization promo video from real photos and verified facts, covering positioning, asset collection, script, voiceover, editing, subtitles, cover, and publish review. Never use generic AI imagery for a real place.
+license: MIT
+---
+
 # Real Photo Promo Video
 
 ## Position the piece before collecting anything
@@ -6,7 +12,7 @@
 
 - Treat a reference video the user supplies as a structure and rhythm reference only. Copy its shot order and pacing if asked, never its footage, wording, or claims about a different subject.
 
-- Apply the source first rule from [Source First Real Entity Media](~/workspace/custom-skills/source_first_real_entity_media/SKILL.md) for the whole job. A promo about a real school, company, or institution must show that actual place, so generic AI campus, office, or crowd imagery is a failed deliverable even when it looks polished.
+- Apply a source-first rule for the whole job: verified source assets and facts before any generation. A promo about a real school, company, or institution must show that actual place, so generic AI campus, office, or crowd imagery is a failed deliverable even when it looks polished.
 
 ## Collect real assets and build the dossier
 
@@ -48,9 +54,7 @@
 
 ## Available connectors
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
 
